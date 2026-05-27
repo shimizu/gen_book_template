@@ -24,7 +24,7 @@
   "author": "Your Name",
   "license": "MIT",
   "devDependencies": {
-    "@vivliostyle/cli": "^9.2.0"
+    "@vivliostyle/cli": "^11.0.0"
   },
   "dependencies": {
     "@vivliostyle/theme-techbook": "^2.0.0"
